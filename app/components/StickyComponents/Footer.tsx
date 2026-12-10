@@ -19,7 +19,7 @@ export default function Footer() {
   return (
     <footer
       id="site-footer"
-      className="w-full px-3 pb-8 pt-6 sm:px-6 md:px-10 lg:px-14 xl:px-16"
+      className="w-full bg-(--cream) px-3 pb-8 pt-6 sm:px-6 md:px-10 lg:px-14 xl:px-16"
     >
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-x-3 pb-5 sm:gap-x-6 sm:pb-6">
         <div className="flex min-w-0 items-center gap-2 sm:gap-4">
